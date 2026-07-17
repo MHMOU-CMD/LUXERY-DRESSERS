@@ -1,0 +1,547 @@
+[
+    {
+        "path": "404.html",
+        "type": "file",
+        "md5": "6c1ecd29c409de1d2af72107add5eab0"
+    },
+    {
+        "path": "assets",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "assets/css",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/assets/css/editor.css",
+        "type": "file",
+        "md5": "4202808df745f2ac7ab250606fa0d272"
+    },
+    {
+        "path": "/assets/css/main.css",
+        "type": "file",
+        "md5": "fa238f48f9a2ab93b0c59a116e831bca"
+    },
+    {
+        "path": "/assets/css/style.css",
+        "type": "file",
+        "md5": "11bee19e86e8eda2cf9a60efd975666d"
+    },
+    {
+        "path": "assets/dynamic",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "assets/js",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/assets/js/scripts.js",
+        "type": "file",
+        "md5": "e9e5c3efbaa696d1490988cf5b30e23b"
+    },
+    {
+        "path": "/assets/js/scripts.min.js",
+        "type": "file",
+        "md5": "700105c316933a8202041b6415abb233"
+    },
+    {
+        "path": "/assets/js/svg-fix.js",
+        "type": "file",
+        "md5": "9b7d020c55e2b4f77ab40c97f88f9ff4"
+    },
+    {
+        "path": "/assets/js/svg-map.js",
+        "type": "file",
+        "md5": "ff4392540fcf4c3d3f5e03806e112816"
+    },
+    {
+        "path": "assets/svg",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/assets/svg/svg-map.svg",
+        "type": "file",
+        "md5": "cf04dfd5c3cc64e0be44692fe7d976a6"
+    },
+    {
+        "path": "authors",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "authors/heba-allam",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/authors/heba-allam/index.html",
+        "type": "file",
+        "md5": "4c47f5372273abb7802d99f020b8471a"
+    },
+    {
+        "path": "authors/heba-allam/page",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "authors/heba-allam/page/2",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/authors/heba-allam/page/2/index.html",
+        "type": "file",
+        "md5": "eea423d038d48ca03f424dfc29e5d38d"
+    },
+    {
+        "path": "authors/heba-allam/page/3",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/authors/heba-allam/page/3/index.html",
+        "type": "file",
+        "md5": "73125e49805dcecfb2eade245db30bc1"
+    },
+    {
+        "path": "authors/heba-allam/page/4",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/authors/heba-allam/page/4/index.html",
+        "type": "file",
+        "md5": "35891b03463c46e9368b025ed9f33689"
+    },
+    {
+        "path": "authors/heba-allam/page/5",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/authors/heba-allam/page/5/index.html",
+        "type": "file",
+        "md5": "481a0f463a7d099d7fc9a05814fe12ec"
+    },
+    {
+        "path": "authors/heba-allam/page/6",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/authors/heba-allam/page/6/index.html",
+        "type": "file",
+        "md5": "95d76c4a84c9274e0fdbb189be38e545"
+    },
+    {
+        "path": "authors/heba-allam/page/7",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/authors/heba-allam/page/7/index.html",
+        "type": "file",
+        "md5": "899babab1b410e3cb1d9206e3a87af24"
+    },
+    {
+        "path": "authors/heba-allam/page/8",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/authors/heba-allam/page/8/index.html",
+        "type": "file",
+        "md5": "f2c287609dcc5771f7056da38a4056de"
+    },
+    {
+        "path": "baroque-vs-victorian-furniture-understanding-two-iconic-luxury-design-styles.html",
+        "type": "file",
+        "md5": "c4883d3e605f8b21eca0958d686f33fa"
+    },
+    {
+        "path": "bespoke-furniture-custom-luxury-pieces-crafted-for-exceptional-interiors.html",
+        "type": "file",
+        "md5": "1e35b1ff2ee830ebbc06a7f7d3ed1760"
+    },
+    {
+        "path": "bnpl-furniture-buy-luxury-furniture-now-pay-over-time.html",
+        "type": "file",
+        "md5": "5ae856b34e049ab0b534d07dcf0534bd"
+    },
+    {
+        "path": "buy-furniture-pay-later-a-complete-guide-to-luxury-furniture-financing.html",
+        "type": "file",
+        "md5": "1e318b0e895f01e32cb8606dce9e2355"
+    },
+    {
+        "path": "buy-now-pay-later-furniture-making-luxury-furniture-more-accessible-through-flexible-financing.html",
+        "type": "file",
+        "md5": "6efda6dd53b8bb30cdf1e61b22548a1c"
+    },
+    {
+        "path": "buy-now-pay-later-home-decor-how-to-finance-luxury-furniture-without-compromising-style.html",
+        "type": "file",
+        "md5": "49c6c75b0b9116a0b66c8df0dd9cc049"
+    },
+    {
+        "path": "california-king-bedroom-sets-a-guide-to-designing-a-luxury-master-suite-with-custom-craftsmanship.html",
+        "type": "file",
+        "md5": "ebaaab78930aad90081cd2e4048bab5a"
+    },
+    {
+        "path": "classic-french-furniture-timeless-elegance-craftsmanship-and-luxury-interior-design.html",
+        "type": "file",
+        "md5": "f36bf2ea455e3e00e6a74910ae30eaaf"
+    },
+    {
+        "path": "classic-french-style-furniture-timeless-elegance-craftsmanship-and-luxury-interior-design.html",
+        "type": "file",
+        "md5": "c28eea4b40979d8125ac729ac51afa55"
+    },
+    {
+        "path": "custom-furniture-a-guide-to-bespoke-luxury-pieces-for-personalized-interiors.html",
+        "type": "file",
+        "md5": "076f2ada04a13a0c51e26ca449f937f4"
+    },
+    {
+        "path": "custom-made-furniture-a-complete-guide-to-luxury-bespoke-furniture-for-your-home.html",
+        "type": "file",
+        "md5": "04b869a1affd8a31101ae1625ee6fb6c"
+    },
+    {
+        "path": "egyptian-style-furniture-a-guide-to-ancient-inspired-luxury-furniture-design.html",
+        "type": "file",
+        "md5": "e2714b51df4cd58e2cef56ac568ccfbd"
+    },
+    {
+        "path": "feed.json",
+        "type": "file",
+        "md5": "a9084d6c63f47a8a83055838eb96c3a8"
+    },
+    {
+        "path": "feed.xml",
+        "type": "file",
+        "md5": "4e3c47f58c0b5a1d572958090f410d8e"
+    },
+    {
+        "path": "french-classic-furniture-a-guide-to-timeless-luxury-craftsmanship-and-elegant-interior-design.html",
+        "type": "file",
+        "md5": "b6e786c1147aa3c733a2b334acfa2010"
+    },
+    {
+        "path": "french-classic-furniture-timeless-european-elegance-for-luxury-american-homes.html",
+        "type": "file",
+        "md5": "4039b03e33d42c7690d71cd922f1864e"
+    },
+    {
+        "path": "french-design-furniture-a-guide-to-timeless-elegance-in-luxury-interiors.html",
+        "type": "file",
+        "md5": "601cde6985c4ca33945b25d3205941af"
+    },
+    {
+        "path": "french-inspired-furniture-timeless-elegance-craftsmanship-and-luxury-interior-design.html",
+        "type": "file",
+        "md5": "c46cb382f1a4e3b38aef597e8afe2dcf"
+    },
+    {
+        "path": "french-luxury-furniture-timeless-european-elegance-craftsmanship-and-custom-design.html",
+        "type": "file",
+        "md5": "a28f53b54f1b91f361b44950bac02bec"
+    },
+    {
+        "path": "french-style-furniture-a-guide-to-timeless-european-elegance-and-luxury-interiors.html",
+        "type": "file",
+        "md5": "e9043f8a90147c752aa7dea183c46411"
+    },
+    {
+        "path": "french-style-of-furniture-a-guide-to-timeless-luxury-craftsmanship-and-elegant-interiors.html",
+        "type": "file",
+        "md5": "cb02225a5c049ca6d3fdd460568ec2f2"
+    },
+    {
+        "path": "handmade-furniture-the-craftsmanship-behind-luxury-custom-and-timeless-home-interiors.html",
+        "type": "file",
+        "md5": "c508e10b1136090ecf9a19c8edf272a4"
+    },
+    {
+        "path": "home-furniture-buy-now-pay-later-how-to-finance-luxury-furniture-without-compromising-quality.html",
+        "type": "file",
+        "md5": "209df938775635e29f05e726121cc3c7"
+    },
+    {
+        "path": "homey-design-catalog-exploring-traditional-luxury-furniture-styles-and-elegant-interior-inspirations.html",
+        "type": "file",
+        "md5": "bf603150a57880cac2e7259c818fe229"
+    },
+    {
+        "path": "homey-design-collections-a-guide-to-luxury-traditional-furniture-styles.html",
+        "type": "file",
+        "md5": "cc16d9b46836b53b7c85b740a4541660"
+    },
+    {
+        "path": "homey-design-furniture-creating-warm-elegant-and-comfortable-luxury-interiors.html",
+        "type": "file",
+        "md5": "3b86a09898b61d452b1fffef5db0488b"
+    },
+    {
+        "path": "index.html",
+        "type": "file",
+        "md5": "19d92a1a8e706c9930c18ebda3520f3d"
+    },
+    {
+        "path": "italian-lacquer-furniture-a-guide-to-luxury-finishes-craftsmanship-and-timeless-interior-design.html",
+        "type": "file",
+        "md5": "dc966c74e2017f9876f65f3aec67571c"
+    },
+    {
+        "path": "luxury-bedroom-furniture-sets-a-guide-to-designing-an-elegant-master-bedroom.html",
+        "type": "file",
+        "md5": "8ef0db3bfec04b20882c7454771d17e9"
+    },
+    {
+        "path": "luxury-dining-tables-a-guide-to-choosing-handcrafted-designs-for-elegant-homes.html",
+        "type": "file",
+        "md5": "f2db41e7cbfa286e1bb0b14fccdf39a0"
+    },
+    {
+        "path": "luxury-furniture-a-guide-to-handcrafted-custom-and-designer-furniture-for-elegant-homes.html",
+        "type": "file",
+        "md5": "9061e4dbc4bf89cfc6337baae9401b1d"
+    },
+    {
+        "path": "luxury-handmade-furniture-the-craftsmanship-behind-timeless-custom-interiors.html",
+        "type": "file",
+        "md5": "5fe75e754a60d3ac9dce0370e6d4c34b"
+    },
+    {
+        "path": "luxury-sofa-sets-a-guide-to-premium-living-room-furniture-for-elegant-homes.html",
+        "type": "file",
+        "md5": "26cb12f98b8ca9da7a1eddda50c0c794"
+    },
+    {
+        "path": "media",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "media/website",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/website/original-51.jpeg",
+        "type": "file",
+        "md5": "e46f48af503f36e5c1f4cfab9da2669b"
+    },
+    {
+        "path": "/media/website/original-57.jpeg",
+        "type": "file",
+        "md5": "a249b10e7c5b6d0c48a7bc2c458dc553"
+    },
+    {
+        "path": "media/website/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/website/responsive/original-51-2xl.jpeg",
+        "type": "file",
+        "md5": "16579ce484e3789bbd688e5429fec3f5"
+    },
+    {
+        "path": "/media/website/responsive/original-51-lg.jpeg",
+        "type": "file",
+        "md5": "16579ce484e3789bbd688e5429fec3f5"
+    },
+    {
+        "path": "/media/website/responsive/original-51-md.jpeg",
+        "type": "file",
+        "md5": "16579ce484e3789bbd688e5429fec3f5"
+    },
+    {
+        "path": "/media/website/responsive/original-51-sm.jpeg",
+        "type": "file",
+        "md5": "2a267b0ee860e0c488bf0391f6a35e33"
+    },
+    {
+        "path": "/media/website/responsive/original-51-xl.jpeg",
+        "type": "file",
+        "md5": "16579ce484e3789bbd688e5429fec3f5"
+    },
+    {
+        "path": "/media/website/responsive/original-51-xs.jpeg",
+        "type": "file",
+        "md5": "1f55089b22a86dad5aea4f809c5a2468"
+    },
+    {
+        "path": "/media/website/responsive/original-57-2xl.jpeg",
+        "type": "file",
+        "md5": "c606dab4d0b69f4cc7aeb3671f385844"
+    },
+    {
+        "path": "/media/website/responsive/original-57-lg.jpeg",
+        "type": "file",
+        "md5": "c606dab4d0b69f4cc7aeb3671f385844"
+    },
+    {
+        "path": "/media/website/responsive/original-57-md.jpeg",
+        "type": "file",
+        "md5": "c606dab4d0b69f4cc7aeb3671f385844"
+    },
+    {
+        "path": "/media/website/responsive/original-57-sm.jpeg",
+        "type": "file",
+        "md5": "d6768f23002b5a6f6669c2e53cc2a75a"
+    },
+    {
+        "path": "/media/website/responsive/original-57-xl.jpeg",
+        "type": "file",
+        "md5": "c606dab4d0b69f4cc7aeb3671f385844"
+    },
+    {
+        "path": "/media/website/responsive/original-57-xs.jpeg",
+        "type": "file",
+        "md5": "4deb5fabf13c4c0bb80415b640660f46"
+    },
+    {
+        "path": "page",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "page/2",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/page/2/index.html",
+        "type": "file",
+        "md5": "7a19c8a03955a62123d03b44b8d8cf64"
+    },
+    {
+        "path": "page/3",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/page/3/index.html",
+        "type": "file",
+        "md5": "d7fbd5d30e84d0f71e2401148861eaf5"
+    },
+    {
+        "path": "page/4",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/page/4/index.html",
+        "type": "file",
+        "md5": "38ff062c083bd1054b830b9683a8b79c"
+    },
+    {
+        "path": "page/5",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/page/5/index.html",
+        "type": "file",
+        "md5": "8749d5b42d031a816572c2bee9020df6"
+    },
+    {
+        "path": "page/6",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/page/6/index.html",
+        "type": "file",
+        "md5": "2ae1053be5ef2de0a32b19d80f81ef99"
+    },
+    {
+        "path": "page/7",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/page/7/index.html",
+        "type": "file",
+        "md5": "7dc10377443d1ca00bb67a99cf2443a7"
+    },
+    {
+        "path": "page/8",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/page/8/index.html",
+        "type": "file",
+        "md5": "a30029796616b5c247a3d4cd48e1bb41"
+    },
+    {
+        "path": "robots.txt",
+        "type": "file",
+        "md5": "67403783bab1dc961fa04733826056aa"
+    },
+    {
+        "path": "shop-now-pay-later-furniture-a-luxury-buyers-guide-to-flexible-furniture-financing.html",
+        "type": "file",
+        "md5": "65b827586802f2a6bdbb88f6145d8b5f"
+    },
+    {
+        "path": "sitemap.xml",
+        "type": "file",
+        "md5": "ee398b577999aa4f324b03924c9b8454"
+    },
+    {
+        "path": "sitemap.xsl",
+        "type": "file",
+        "md5": "03c2f9a7fdcc46ff05c435907614a0b8"
+    },
+    {
+        "path": "tags",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/tags/index.html",
+        "type": "file",
+        "md5": "f13f8ded76a1d9b4d31f8549d0a4fa82"
+    },
+    {
+        "path": "the-role-of-handcrafted-details-in-luxury-egyptian-furniture.html",
+        "type": "file",
+        "md5": "a5c54dca36df2af611132bd8043d19fe"
+    },
+    {
+        "path": "traditional-french-furniture-timeless-luxury-craftsmanship-and-classic-european-design.html",
+        "type": "file",
+        "md5": "cf27c8d13247d946a9337a9f44af5bea"
+    },
+    {
+        "path": "victorian-furniture-a-guide-to-timeless-luxury-craftsmanship-and-classic-interior-design.html",
+        "type": "file",
+        "md5": "a60ca098f0448eef7ea8975d648251aa"
+    },
+    {
+        "path": "victorian-style-furniture-a-complete-guide-to-timeless-luxury-interiors.html",
+        "type": "file",
+        "md5": "88fee232fa6a6c2a5dd251b3216de389"
+    },
+    {
+        "path": "why-handcrafted-furniture-remains-valuable-in-luxury-interior-design.html",
+        "type": "file",
+        "md5": "4ba1ea87caf0df8f74608fef01127d10"
+    },
+    {
+        "path": "why-handcrafted-luxury-dressers-are-a-long-term-investment.html",
+        "type": "file",
+        "md5": "4252b8b5166a2386990f9a81a4114d48"
+    }
+]
